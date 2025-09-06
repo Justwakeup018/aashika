@@ -1,0 +1,18 @@
+body{
+    background-color:yellow;
+    font-style: italic;
+    font-weight: bold;
+}
+
+h1{
+    font-size: 40px;
+    line-height: 39px;
+    color:red;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+img{
+    width: 900px;
+    height: 500px;
+    border-radius: 20px;
+}
